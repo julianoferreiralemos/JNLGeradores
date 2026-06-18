@@ -1,10 +1,10 @@
-# J2 Geradores - Website Institucional
+# JNL Geradores - Website Institucional
 
-![J2 Geradores Logo](images/logo.png)
+![JNL Geradores Logo](images/logo.png)
 
 ## 📋 Sobre o Projeto
 
-Website institucional da **J2 Geradores**, empresa especializada em soluções de energia para empresas. O site apresenta os serviços de aluguel de geradores, automação e manutenção, com foco em atendimento 24/7 e tecnologia de ponta.
+Website institucional da **JNL Geradores**, empresa especializada em soluções de energia para empresas. O site apresenta os serviços de aluguel de geradores, automação e manutenção, com foco em atendimento 24/7 e tecnologia de ponta.
 
 **Slogan:** "Não fique no escuro!"
 
@@ -30,7 +30,7 @@ Website institucional da **J2 Geradores**, empresa especializada em soluções d
 ## 📁 Estrutura do Projeto
 
 ```
-J2geradores/
+JNLgeradores/
 ├── images/                 # Imagens do projeto
 │   ├── Gerador1.jpg       # Imagens dos geradores
 │   ├── Gerador2.jpg
@@ -89,7 +89,7 @@ O site foi desenvolvido com abordagem mobile-first, garantindo:
 
 ## 📄 Licença
 
-© 2025 J2 Geradores. Todos os direitos reservados.
+© 2025 JNL Geradores. Todos os direitos reservados.
 
 ---
 
