@@ -91,7 +91,7 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
 });
-window.JNLGeradores = {
+window.JCNLGeradores = {
     openWhatsApp,
     toggleMobileMenu
 };
