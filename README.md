@@ -1,10 +1,10 @@
-# JNL Geradores - Website Institucional
+# JCNL Geradores - Website Institucional
 
-![JNL Geradores Logo](images/logo.png)
+![JCNL Geradores Logo](images/jcnl-logo.png)
 
 ## 📋 Sobre o Projeto
 
-Website institucional da **JNL Geradores**, empresa especializada em soluções de energia para empresas. O site apresenta os serviços de aluguel de geradores, automação e manutenção, com foco em atendimento 24/7 e tecnologia de ponta.
+Website institucional da **JCNL Geradores**, empresa especializada em soluções de energia para empresas. O site apresenta os serviços de aluguel de geradores, automação e manutenção, com foco em atendimento 24/7 e tecnologia de ponta.
 
 **Slogan:** "Não fique no escuro!"
 
@@ -30,7 +30,7 @@ Website institucional da **JNL Geradores**, empresa especializada em soluções 
 ## 📁 Estrutura do Projeto
 
 ```
-JNLgeradores/
+./
 ├── images/                 # Imagens do projeto
 │   ├── Gerador1.jpg       # Imagens dos geradores
 │   ├── Gerador2.jpg
@@ -39,7 +39,8 @@ JNLgeradores/
 │   ├── Gerador5.jpg
 │   ├── Gerador6.jpg
 │   ├── Gerador7.jpg
-│   └── logo.png           # Logo da empresa
+│   ├── jcnl-logo.png      # Logo da empresa
+│   └── jcnl-favicon.png   # Ícone da aba
 ├── index.html             # Página principal
 ├── styles.css             # Estilos customizados
 ├── script.js              # Funcionalidades JavaScript
@@ -89,7 +90,7 @@ O site foi desenvolvido com abordagem mobile-first, garantindo:
 
 ## 📄 Licença
 
-© 2025 JNL Geradores. Todos os direitos reservados.
+© 2025 JCNL Geradores. Todos os direitos reservados.
 
 ---
 
